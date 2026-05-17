@@ -1,0 +1,1 @@
+# egoshigo.github.io
